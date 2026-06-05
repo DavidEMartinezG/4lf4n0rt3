@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyectos | Grupo Alfa Fox del Norte</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Oswald:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { heading: ['Oswald', 'sans-serif'], body: ['Inter', 'sans-serif'] },
+                    colors: { 
+                        brand: '#f59e0b',
+                        navText: '#1f2937'
+                    }
+                }
+            }
+        }
+    </script>
+    <style> 
+        body { font-family: 'Inter', sans-serif; background-color: #ffffff; color: #4b5563; } 
+        .font-heading { font-family: 'Oswald', sans-serif; } 
+    </style>
+</head>
+<body class="flex flex-col min-h-screen">
+
+    <!-- NAVBAR CLARA -->
+    <nav class="bg-white border-b border-gray-200 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-3 group">
+                <img src="assets/logo 1.jpg" alt="Logo Grupo Alfa Fox del Norte" class="h-16 md:h-20 w-auto">
+                <span class="font-heading font-bold text-xl tracking-wider text-navText uppercase group-hover:text-brand transition">Alfa Fox <span class="text-gray-500 text-sm">del Norte</span></span>
+            </a>
+            <div class="hidden md:flex space-x-8 text-sm font-heading tracking-widest uppercase">
+                <a href="index.html" class="text-navText hover:text-brand transition">Inicio</a>
+                <a href="servicios.html" class="text-navText hover:text-brand transition">Servicios</a>
+                <a href="proyectos.html" class="text-brand transition">Proyectos</a>
+                <a href="contacto.html" class="text-navText hover:text-brand transition">Contacto</a>
+            </div>
+            <button id="menu-btn" class="md:hidden text-navText hover:text-brand"><i data-lucide="menu" class="w-8 h-8"></i></button>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-200">
+            <div class="flex flex-col px-4 py-4 space-y-2 font-heading tracking-widest uppercase">
+                <a href="index.html" class="block px-4 py-2 text-navText hover:text-brand">Inicio</a>
+                <a href="servicios.html" class="block px-4 py-2 text-navText hover:text-brand">Servicios</a>
+                <a href="proyectos.html" class="block px-4 py-2 text-white bg-brand font-bold">Proyectos</a>
+                <a href="contacto.html" class="block px-4 py-2 text-navText hover:text-brand">Contacto</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- CABECERA -->
+    <header class="bg-gray-50 py-20 text-center border-b border-gray-200">
+        <div class="max-w-3xl mx-auto px-6">
+            <h1 class="text-4xl md:text-5xl font-heading font-bold text-gray-900 uppercase tracking-wider mb-4">Proyectos Ejecutados</h1>
+            <div class="w-16 h-1 bg-brand mx-auto mb-6"></div>
+            <p class="text-gray-600 font-normal">Nuestra trayectoria respaldada en obras entregadas con calidad y seguridad.</p>
+        </div>
+    </header>
+
+    <main class="flex-grow py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            
+            <!-- Galería de imágenes -->
+            <div class="relative group overflow-hidden bg-gray-100">
+                <img src="assets/nave.jpg" alt="Nave Industrial" class="w-full h-72 object-cover grayscale opacity-80 group-hover:grayscale-0 group-hover:opacity-100 group-hover:scale-105 transition duration-500">
+                <div class="absolute bottom-0 left-0 w-full p-4 bg-gradient-to-t from-gray-900 to-transparent opacity-0 group-hover:opacity-100 transition duration-500">
+                    <h4 class="font-heading text-white uppercase tracking-widest">Nave Industrial</h4>
+                </div>
+            </div>
+            
+            <div class="relative group overflow-hidden bg-gray-100">
+                <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=600" alt="Estructura Comercial" class="w-full h-72 object-cover grayscale opacity-80 group-hover:grayscale-0 group-hover:opacity-100 group-hover:scale-105 transition duration-500">
+                <div class="absolute bottom-0 left-0 w-full p-4 bg-gradient-to-t from-gray-900 to-transparent opacity-0 group-hover:opacity-100 transition duration-500">
+                    <h4 class="font-heading text-white uppercase tracking-widest">Estructura Comercial</h4>
+                </div>
+            </div>
+
+            <div class="relative group overflow-hidden bg-gray-100">
+                <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?q=80&w=600" alt="Ingeniería Civil" class="w-full h-72 object-cover grayscale opacity-80 group-hover:grayscale-0 group-hover:opacity-100 group-hover:scale-105 transition duration-500">
+                <div class="absolute bottom-0 left-0 w-full p-4 bg-gradient-to-t from-gray-900 to-transparent opacity-0 group-hover:opacity-100 transition duration-500">
+                    <h4 class="font-heading text-white uppercase tracking-widest">Ingeniería Civil</h4>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-100 border-t border-gray-200 py-12 mt-auto">
+        <div class="max-w-7xl mx-auto px-6 text-center text-gray-600 text-sm">
+            <p>&copy; 2026 Grupo Alfa Fox del Norte. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+        document.getElementById('menu-btn').addEventListener('click', () => {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>

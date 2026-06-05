@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio | Grupo Alfa Fox del Norte</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Oswald:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { heading: ['Oswald', 'sans-serif'], body: ['Inter', 'sans-serif'] },
+                    colors: { 
+                        brand: '#f59e0b', // Acento
+                        dark: '#ffffff', // Fondo principal (blanco)
+                        darker: '#f3f4f6', // Fondo secundario (gris claro)
+                        light: '#4b5563', // Texto principal (gris oscuro)
+                        navText: '#1f2937' // Texto de navegación
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #ffffff; color: #4b5563; }
+        h1, h2, h3, h4, .font-heading { font-family: 'Oswald', sans-serif; }
+    </style>
+</head>
+<body class="flex flex-col min-h-screen">
+
+    <!-- NAVBAR CLARA -->
+    <nav class="bg-white border-b border-gray-200 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-3 group">
+                <img src="assets/logo 1.jpg" alt="Logo Grupo Alfa Fox del Norte" class="h-16 md:h-20 w-auto">
+                <span class="font-heading font-bold text-xl tracking-wider text-navText uppercase group-hover:text-brand transition">Alfa Fox <span class="text-gray-500 text-sm">del Norte</span></span>
+            </a>
+            
+            <div class="hidden md:flex space-x-8 text-sm font-heading tracking-widest uppercase">
+                <a href="index.html" class="text-brand transition">Inicio</a>
+                <a href="servicios.html" class="text-navText hover:text-brand transition">Servicios</a>
+                <a href="proyectos.html" class="text-navText hover:text-brand transition">Proyectos</a>
+                <a href="contacto.html" class="text-navText hover:text-brand transition">Contacto</a>
+            </div>
+
+            <button id="menu-btn" class="md:hidden text-navText hover:text-brand">
+                <i data-lucide="menu" class="w-8 h-8"></i>
+            </button>
+        </div>
+        
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-200">
+            <div class="flex flex-col px-4 py-4 space-y-2 font-heading tracking-widest uppercase">
+                <a href="index.html" class="block px-4 py-2 text-white bg-brand font-bold">Inicio</a>
+                <a href="servicios.html" class="block px-4 py-2 text-navText hover:text-brand">Servicios</a>
+                <a href="proyectos.html" class="block px-4 py-2 text-navText hover:text-brand">Proyectos</a>
+                <a href="contacto.html" class="block px-4 py-2 text-navText hover:text-brand">Contacto</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <header class="relative bg-darker h-[85vh] flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 w-full h-full">
+            <img src="assets/obra.jpg" alt="Obra Pesada" class="w-full h-full object-cover opacity-30 grayscale">
+            <div class="absolute inset-0 bg-gradient-to-t from-gray-100 to-transparent"></div>
+        </div>
+        
+        <div class="relative z-10 max-w-5xl mx-auto px-6 text-center">
+            <span class="block text-brand font-heading tracking-[0.3em] uppercase text-sm mb-6 font-semibold">Ingeniería • Arquitectura • Construcción</span>
+            <h1 class="text-5xl md:text-7xl font-heading font-bold text-gray-900 uppercase tracking-tight mb-6">
+                Construimos el progreso de la <span class="text-brand">industria</span>
+            </h1>
+            <p class="text-gray-700 text-lg font-normal max-w-2xl mx-auto mb-10">
+                Soluciones eficientes, innovadoras y de alta calidad para los sectores industrial, comercial e institucional en México.
+            </p>
+            <a href="proyectos.html" class="inline-block bg-brand text-white px-8 py-4 font-heading font-bold uppercase tracking-widest hover:bg-yellow-500 transition shadow-lg">Ver Proyectos</a>
+        </div>
+    </header>
+
+    <main class="flex-grow">
+        <!-- INTRODUCCIÓN -->
+        <section class="py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="text-3xl md:text-5xl font-heading text-gray-900 mb-6 uppercase">Excelencia en <br>Obra Pesada</h2>
+                    <div class="w-16 h-1 bg-brand mb-8"></div>
+                    <p class="text-gray-600 leading-relaxed mb-6 font-normal">
+                        Grupo Alfa Fox del Norte es una empresa mexicana comprometida con el desarrollo integral. Contamos con amplia experiencia en la ejecución de obras de ingeniería civil y obra pesada, participando en proyectos que exigen altos estándares técnicos, operativos y de seguridad.
+                    </p>
+                    <p class="text-gray-600 leading-relaxed mb-8 font-normal">
+                        Nuestro equipo multidisciplinario trabaja con procesos orientados a la mejora continua, garantizando calidad, eficiencia y cumplimiento desde el diseño hasta la entrega final.
+                    </p>
+                    <a href="servicios.html" class="flex items-center gap-2 text-brand font-heading font-semibold uppercase tracking-widest hover:text-yellow-600 transition">
+                        Nuestros Servicios <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                    </a>
+                </div>
+                <div class="relative">
+                    <div class="absolute -inset-4 border-2 border-gray-200 translate-x-4 translate-y-4"></div>
+                    <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=800" alt="Estructura" class="relative z-10 w-full h-[500px] object-cover hover:grayscale-0 transition duration-700 shadow-md">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-100 border-t border-gray-200 py-12 mt-auto">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-8 text-sm">
+            <div>
+                <span class="font-heading font-bold text-xl text-gray-900 uppercase mb-4 block">Alfa Fox</span>
+                <p class="text-gray-600 font-normal">Impulsando el progreso económico y social a través de infraestructura funcional y duradera.</p>
+            </div>
+            <div class="font-heading tracking-widest uppercase flex flex-col space-y-2 text-gray-600 font-semibold">
+                <a href="servicios.html" class="hover:text-brand transition">Servicios</a>
+                <a href="proyectos.html" class="hover:text-brand transition">Proyectos</a>
+                <a href="contacto.html" class="hover:text-brand transition">Contacto</a>
+            </div>
+            <div class="text-gray-600 space-y-2 font-normal">
+                <p><a href="mailto:grupoalfafox.slw@gmail.com" class="hover:text-brand transition">grupoalfafox.slw@gmail.com</a></p>
+                <p><a href="https://wa.me/528444943186" class="hover:text-brand transition">+52 844-494-3186</a></p> 
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+        document.getElementById('menu-btn').addEventListener('click', () => {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
